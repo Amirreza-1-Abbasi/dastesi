@@ -1,0 +1,266 @@
+{
+  "categories": [
+    {
+      "name": "خانه",
+      "subcategories": []
+    },
+    {
+      "name": "لوازم جانبی موبایل و کامپیوتر",
+      "subcategories": [
+        "ماوس و کیبورد و پدموس",
+        "اسپیکر",
+        {
+          "name": "تجهیزات ذخیره سازی",
+          "subcategories": [
+            "فلش و مموری",
+            "کارت حافظه",
+            "هارد اکسترنال"
+          ]
+        },
+        "فلش مموری",
+        "کارت حافظه",
+        "هارد اکسترنال",
+        "هولدر و نگهدارنده",
+        {
+          "name": "کابل شارژ",
+          "subcategories": [
+            "کابل شارژ میکرو یو اس بی",
+            "کابل شارژ تایپ سی",
+            "کابل شارژ لایتنینگ",
+            "کابل شارژ دو سر تایپ سی",
+            "کابل شارژ تایپ سی به لایتنینگ",
+            "کابل شارژ سه کاره",
+            "کابل شارژ سامسونگ",
+            "کابل شارژ آیفون"
+          ]
+        },
+        {
+          "name": "آداپتور و شارژر",
+          "subcategories": [
+            "شارژر دیواری",
+            "شارژر وایرلس",
+            "شارژر رومیزی",
+            "شارژر فندکی",
+            "شارژر سامسونگ",
+            "شارژر آیفون"
+          ]
+        },
+        {
+          "name": "هندزفری و هدست، میکروفون",
+          "subcategories": [
+            "میکروفون",
+            "هندزفری سیم دار",
+            "هدست سیم دار",
+            "هدفون بلوتوث",
+            "هندزفری بلوتوث دو گوش",
+            "هندزفری بلوتوث دورگردنی",
+            "هندزفری بلوتوث تک گوش"
+          ]
+        },
+        "پاوربانک و جامپ استارتر",
+        "دسته بازی و خنک کننده موبایل",
+        "انواع تبدیل برق",
+        "کابل و دانگل انتقال تصویر",
+        "انواع هاب",
+        "فن خنک کننده کامپیوتر",
+        "قاب و گلس"
+      ]
+    },
+    {
+      "name": "کابل - مبدل - رابط",
+      "subcategories": [
+        "کابل HDMI",
+        "کابل پرینتر",
+        "کابل هارد اکسترنال",
+        "انواع رابط و تبدیل",
+        "کابل AUX",
+        "کابل 2 به 1 صدا",
+        "کابل اپتیکال",
+        "کابل و فیش OTG"
+      ]
+    },
+    {
+      "name": "لوازم تولید محتوا",
+      "subcategories": [
+        "میکروفون",
+        "رینگ لایت و پایه"
+      ]
+    },
+    {
+      "name": "لوازم شبکه",
+      "subcategories": [
+        "مودم - روتر",
+        "هاب شبکه",
+        "مودم همراه",
+        "لوازم جانبی"
+      ]
+    },
+    {
+      "name": "کنسول بازی و لوازم جانبی",
+      "subcategories": [
+        "کیف",
+        "کنسول",
+        "موس و کیبورد",
+        "دسته بازی",
+        "هندزفری و هدست",
+        "شارژر دسته بازی"
+      ]
+    },
+    {
+      "name": "لوازم خانگی و شخصی",
+      "subcategories": [
+        "انواع گجت های جذاب",
+        {
+          "name": "باتری و شارژر",
+          "subcategories": [
+            "باتری آلکالاین",
+            "باتری ساده",
+            "باتری شارژی",
+            "شارژر باتری",
+            "باتری سکه ای"
+          ]
+        },
+        "اندروید باکس و گیرنده دیجیتال",
+        "آنتن رومیزی",
+        "مچ بند و ساعت هوشمند",
+        "محصولات کمبو",
+        "رابط برق و USB",
+        "اف ام پلیر"
+      ]
+    },
+    {
+      "name": "برندها",
+      "subcategories": [
+        { "fa": "هایلو", "en": "Haylou" },
+        { "fa": "دای هارد", "en": "Die Hard" },
+        { "fa": "اسکال کندی", "en": "SkullCandy" },
+        { "fa": "اپل", "en": "Apple" },
+        { "fa": "کملیون", "en": "Camelion" },
+        { "fa": "کلومن پلاس", "en": "Koluman Plus" },
+        { "fa": "یسیدو", "en": "Yesido" },
+        { "fa": "نزتک", "en": "Naztech" },
+        { "fa": "پرووان", "en": "ProOne" },
+        { "fa": "ال دی نیو", "en": "Ldnio" },
+        { "fa": "دوراسل", "en": "Duracell" },
+        { "fa": "سومو", "en": "Somo" },
+        { "fa": "بیسوس", "en": "Baseus" },
+        { "fa": "بویا", "en": "Boya" },
+        { "fa": "مک دودو", "en": "Mcdodo" },
+        { "fa": "پاورولوژی", "en": "Powerology" },
+        { "fa": "راوپاور", "en": "Ravpower" },
+        { "fa": "آکی", "en": "Aukey" },
+        { "fa": "انکر", "en": "Anker" },
+        { "fa": "آینوبن", "en": "Inoben" },
+        { "fa": "مومکس", "en": "Momax" },
+        { "fa": "وسترن دیجیتال", "en": "Western Digital" },
+        { "fa": "شیائومی", "en": "Xiaomi" },
+        { "fa": "پاناسونیک", "en": "Panasonic" },
+        { "fa": "نیکین", "en": "Neekin" },
+        { "fa": "پایونیر", "en": "Pioneer" },
+        { "fa": "جی پی", "en": "GP" },
+        { "fa": "ای فورتک", "en": "A4tech" },
+        { "fa": "وان مور", "en": "1More" },
+        { "fa": "مکسل", "en": "Maxell" }
+      ]
+    }
+  ],
+  "slider": [
+    { "id": 1, "image": "./imageSlider1/banner acefast.jpg", "title": "image1", "description": "gray" },
+    { "id": 2, "image": "./imageSlider1/banner-dastresi-1 (1).png", "title": "image2", "description": "purple" },
+    { "id": 3, "image": "./imageSlider1/banner-dastresi-2-min (1).png", "title": "image3", "description": "blue" },
+    { "id": 4, "image": "./imageSlider1/banner-dastresi-4-min.png", "title": "image4", "description": "orange" }
+  ],
+  "products": [
+    { "id": 1, "alt": "شارژر فندکی", "image": "../product-img/product-image-3.jpg", "price": "۵۸۵,۰۰۰", "discount": "تومان تخفیف۳۰۰,۰۰۰",
+     "description": "شارژر فندکی 49 واتی راوپاور مدل RavPower", "currency": "تومان", "previous_price": "۸۸۵,۰۰۰" },
+    { "id": 2, "alt": "شارژر دیواری", "image": "../product-img/product-image-4.jpg", "price": "۶۹۵,۰۰۰", "discount": "تومان تخفیف۱۰۰,۰۰۰", 
+    "description": "شارژر راوپاور 25 واتی مدل Ravpower", "currency": "تومان", "previous_price": "۷۹۵,۰۰۰" },
+    { "id": 3, "alt": "پاوربانک", "image": "../product-img/product-image-5.jpg", "price": "۱,۲۹۰,۰۰۰", "discount": "تومان تخفیف۱۰۱,۰۰۰", 
+    "description": "پاوربانک مکدودو 5 هزار میلی امپر مدل Mcdodo", "currency": "تومان", "previous_price": "۱,۳۹۱,۰۰۰" }
+  ],
+  "products-2": [
+    { "id": 1, "alt": "هنزفری بلوتوثی", "image": "../product-img/product-image-1.jpg", "price": "۲۹۸,۰۰۰", "discount": "تومان تخفیف۵۰۰,۰۰۰",
+     "description": "هنزفری بلوتوثی دورگردنی راوپاور مدل RavPower", "currency": "تومان", "previous_price": "۷۹۸,۰۰۰" },
+    { "id": 2, "alt": "شارژر دیواری", "image": "../product-img/product-image-2.jpg", "price": "۷۲۷,۰۰۰", "discount": "تومان تخفیف۲۰۳,۰۰۰",
+     "description": "شارژر دیواری 30 واتی اکی مدل Aukey", "currency": "تومان", "previous_price": "۹۳۰,۰۰۰" }
+  ],
+  "slider2": [
+    { "id": 1, "image": "./imageslider2/adaptor-slider2.png", "alt": "image1" },
+    { "id": 2, "image": "./imageslider2/battery-slider2.png", "alt": "image2" },
+    { "id": 3, "image": "./imageslider2/cable-slider2.png", "alt": "image3" },
+    { "id": 4, "image": "./imageslider2/gaming-slider2.png", "alt": "image4" },
+    { "id": 5, "image": "./imageslider2/handsfree-slider2.png", "alt": "image5" },
+    { "id": 6, "image": "./imageslider2/Holder Negahdarande-slider2.png", "alt": "image6" },
+    { "id": 7, "image": "./imageslider2/mobadel o rabet-slider2.png", "alt": "image7" },
+    { "id": 8, "image": "./imageslider2/powerbank-slider2.png", "alt": "image8" }
+  ],
+  "slider3": [
+    { "id": 1, "alt": "image1", "image": "./imageSlider3/image1-slider3.jpg", "price": "۴,۶۹۰,۰۰۰", "discription2": "پاوربانک 27600 میلی امپری 126 واتی...", "description": "پاوربانک و جامپ استارتر", "currency": "تومان" },
+    { "id": 2, "alt": "image2", "image": "./imageSlider3/image2-slider3.jpg", "price": "۷۸۰,۰۰۰", "discription2": "جت فن 150 واتی گرین مدل Green Lion...", "description": "انواع گجت های جذاب", "currency": "تومان" },
+    { "id": 3, "alt": "image3", "image": "./imageSlider3/image3-slider3.jpg", "price": "۲,۸۲۰,۰۰۰", "discription2": "پاوربانک16000 میلی امپر سولار مدل 20...", "description": "پاوربانک و جامپ استارتر", "currency": "تومان" },
+    { "id": 4, "alt": "image4", "image": "./imageSlider3/image4-slider3.jpg", "price": "۵۸۵,۰۰۰", "discription2": "شارژر دیواری 20 واتی انکر به همراه کابل...", "description": "شارژر دیواری", "currency": "تومان" },
+    { "id": 5, "alt": "image5", "image": "./imageSlider3/image5-slider3.jpg", "price": "۲,۳۹۷,۰۰۰", "discription2": "پاوربانک 50000 میلی امپر 22.5 واتی...", "description": "پاوربانک و جامپ استارتر", "currency": "تومان" },
+    { "id": 6, "alt": "image6", "image": "./imageSlider3/image6-slider3.jpg", "price": "۵۵۰,۰۰۰", "discription2": "کابل شارژ مگنتی تایپ سی به لایتنینگ...", "description": "تایپ سی به لایتنینگ", "currency": "تومان" },
+    { "id": 7, "alt": "image7", "image": "./imageSlider3/image7-slider3.jpg", "price": "۱,۹۴۷,۰۰۰", "discription2": "پاوربانک 10000 میلی امپری وایرلس مدل...", "description": "پاوربانک و جامپ استارتر", "currency": "تومان" }
+  ],
+  "slider4": [
+    { "id": 1, "alt": "image1", "image": "./imageslider4/image1-slider-4.jpg", "price": "۲,۵۹۰,۰۰۰", "discription2": "کیبورد بلوتوثی مافی مدل mofii phoe", "description": "موس و کیبورد و پدموس", "currency": "تومان" },
+    { "id": 2, "alt": "image2", "image": "./imageslider4/image2-slider-4.jpg", "price": "۲۰۹,۰۰۰", "discription2": "باتری قلمی رنگی 10 تایی مدل xiao...", "description": "باتری الکالاین", "currency": "تومان" },
+    { "id": 3, "alt": "image3", "image": "./imageslider4/image3-slider-4.jpg", "price": "۲۰۹,۰۰۰", "discription2": "باتری نیم قلمی 10 تایی رنگی مدل xiao...", "description": "باتری الکالاین", "currency": "تومان" },
+    { "id": 4, "alt": "image4", "image": "./imageslider4/image4-slider-4.jpg", "price": "۱,۹۹۷,۰۰۰", "discription2": "شارژر دیواری گان 100 واتی الدینیو", "description": "شارژر دیواری", "currency": "تومان" },
+    { "id": 5, "alt": "image5", "image": "./imageslider4/image5-slider-4.jpg", "price": "۲,۳۹۵,۰۰۰", "discription2": "هنزفری بلوتوثی القایی پاورولوژی...", "description": "هنزفری بلوتوثی دو گوش", "currency": "تومان" },
+    { "id": 6, "alt": "image6", "image": "./imageslider4/image6-slider-4.jpg", "price": "۴,۴۰۰,۰۰۰", "discription2": "رینگ لایت 18 اینچ 100 واتی مشکی...", "description": "رینگلایت و پایه", "currency": "تومان" },
+    { "id": 7, "alt": "image7", "image": "./imageslider4/image7-slider-4.jpg", "price": "۶,۷۹۵,۰۰۰", "discription2": "جامپ استارتر و پمپ باد پاورولوژی", "description": "پاوربانک و جامپ استارتر", "currency": "تومان" }
+  ],
+  "slider5": [
+    { "id": 1, "image": "./imageSlider5/image1-slider5.jpg", "alt": "image1" },
+    { "id": 2, "image": "./imageSlider5/image2-slider5.jpg", "alt": "image2" },
+    { "id": 3, "image": "./imageSlider5/image3-slider5.jpg", "alt": "image3" },
+    { "id": 4, "image": "./imageSlider5/image4-slider5.jpg", "alt": "image4" },
+    { "id": 5, "image": "./imageSlider5/image5-slider5.jpg", "alt": "image5" },
+    { "id": 6, "image": "./imageSlider5/image6-slider5.jpg", "alt": "image6" },
+    { "id": 7, "image": "./imageSlider5/image7-slider5.jpg", "alt": "image7" }
+  ],
+  "slider6": [
+    { "id": 1, "image": "./imageSlider6/image1-slider6.jpg", "description":"بهترین هارد اکسترنال SSD سرعت و امنیت", "alt": "image1" },
+    { "id": 2, "image": "./imageSlider6/image2-slider6.jpg", "description":"راهنمای خرید میکروفون زیر ۱ میلیون تومان", "alt": "image2" },
+    { "id": 3, "image": "./imageSlider6/image3-slider6.jpg", "description":"بویا معرفی ۵ مدل از بهترین میکروفون", "alt": "image3" },
+    { "id": 4, "image": "./imageSlider6/image4-slider6.jpg", "description":"خرید بهترین هنزفری سیمی تا ۵۰۰ تومان", "alt": "image4" },
+    { "id": 5, "image": "./imageSlider6/image5-slider6.jpg", "description":"بهترین ساعت هوشمند صفحه گرد:مدل برتر", "alt": "image5" },
+    { "id": 6, "image": "./imageSlider6/image6-slider6.jpg", "description":" پاوربانک پاورولوژی+با کیفیت ترین ها", "alt": "image6" },
+    { "id": 7, "image": "./imageSlider6/image7-slider6.jpg", "description":"راهنمای تشخیص شارژر اصلی آیفون ها", "alt": "image7" },
+    { "id": 8, "image": "./imageSlider6/image8-slider6.jpg", "description":"چرا باید از ماساژر چشم استفاده کنید؟", "alt": "image8" }
+  ],
+  "product3" : [
+    {"id": 1 , "image" : "./icon/icon1.png" ,"description" : "قیمت مناسب با بالاترین کیفیت" ,"alt" : "image1" , "discription2" : "گروه دسترسی در تلاش است که کالای با کیفیت را با مناسب‌ترین قیمت به دست شما برساند."},
+    {"id": 2 , "image" : "./icon/icon2.png" , "description" : "مشاوره تخصصی برای خرید محصول" , "alt" :"image2" , "discription2" : "برای خرید هر محصول با تیم دسترسی در ارتباط باشید تا بهترین انتخاب رو انجام دهید."},
+    {"id": 3 , "image" : "./icon/icon3.png" , "description" : "ارسال سریع" , "alt" : "image3" , "discription2" : "ارسال از طریق تیپاکس، پست پیشتاز و پیک موتوری (ویژه تهران) صورت می گیرد."},
+    {"id": 4 , "image" : "./icon/icon4.png" , "description" : "امکان خرید حضوری" , "alt" : "image4" , "discription2" : "مشتری گرامی جهت خرید حضوری می‌توانید به آدرس مندرج در پایین سایت مراجعه نمایید."}
+  ],
+"footer1": [
+  {
+    "id": 1,
+    "icon": "Phone",
+    "label": "تلفن تماس",
+    "value": "021-33902646",
+    "link": "tel:02133902646"
+    
+  },
+  {
+    "id": 2,
+    "icon": "Clock",
+    "label": "ساعت کاری",
+    "value": "شنبه تا چهارشنبه از ساعت 10 صبح الی 18 - پنج‌شنبه‌ها از 10 صبح الی 16"
+  },
+  {
+    "id": 3,
+    "icon": "MapPin",
+    "label": "آدرس",
+    "value": "تهران - میدان امام خمینی - پاساژ لباف - همکف - پلاک 3 - فروشگاه بدیع",
+    "link": "https://maps.google.com/?q=تهران میدان امام خمینی پاساژ لباف"
+  }
+]
+}
+
+
+ 

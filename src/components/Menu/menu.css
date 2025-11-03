@@ -1,0 +1,25 @@
+.dropdown-content {
+  display: none; /* مخفی کردن زیرمنو به طور پیش‌فرض */
+  position: absolute;
+  top: 100%;
+  right: 0;
+  min-width: 250px;
+  padding: 0.75rem 0;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block; /* نمایش زیرمنو هنگام هاور */
+}
+
+.sub-dropdown-content {
+  display: none; /* مخفی کردن زیرمنو به طور پیش‌فرض */
+  position: absolute;
+  right: 100%;
+  top: 0;
+  min-width: 250px;
+  padding: 0.75rem 0;
+}
+
+.sub-dropdown:hover .sub-dropdown-content {
+  display: block; /* نمایش زیرمنو هنگام هاور */
+}
